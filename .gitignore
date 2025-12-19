@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# VS Code
+.vscode/
+
+# Docker
+.docker/
+
+# AWS credentials (never commit secrets!)
+.aws/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
